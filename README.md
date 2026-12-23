@@ -118,6 +118,8 @@ python3 demo.py
 
 ## About
 
-Built by **Olivier Boukli** ([U-Ack-It](https://github.com/U-Ack-It)): 9 years of construction site coordination in Paris, network administration before that, luxury client service in Miami, and now AI agent systems with the safety written in code. Same pattern as my personal AI system, [CHANCO OS](https://github.com/U-Ack-It/chanco-os).
+Built by **Olivier Boukli** ([U-Ack-It](https://github.com/U-Ack-It)): 9 years of construction site coordination in Paris, network administration before that, luxury client service in Miami, and now AI agent systems with the safety written in code. Same pattern as my personal AI system, [IC1](https://github.com/U-Ack-It/chanco-os) (Intelligent Computer One).
 
-The three modules here are MIT licensed. The Obrava app and its name are not part of that license.
+## License
+
+**All rights reserved.** You may read this repository and run it to evaluate it. Copying, reuse, resale and AI training need my written permission: contact@u-ack-it.com. See [LICENSE](LICENSE). The version up to commit a68d38c was MIT.

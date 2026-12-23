@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Olivier Boukli (U-Ack-It)
+# SPDX-License-Identifier: LicenseRef-UAckIt-All-Rights-Reserved
+# All rights reserved. For reading and evaluation only: see LICENSE.
 """
 Phone buttons: the owner answers "Approve / Decline" from a phone notification, safely.
 
