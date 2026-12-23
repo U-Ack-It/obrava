@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Olivier Boukli (U-Ack-It)
+# SPDX-License-Identifier: LicenseRef-UAckIt-All-Rights-Reserved
+# All rights reserved. For reading and evaluation only: see LICENSE.
 """
 Break tests: sabotage one safety rule at a time (in a temporary copy) and check that the tests notice.
 A break test PASSES when the test suite FAILS. If a sabotage slips through, the tests are too weak.

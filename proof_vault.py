@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Olivier Boukli (U-Ack-It)
+# SPDX-License-Identifier: LicenseRef-UAckIt-All-Rights-Reserved
+# All rights reserved. For reading and evaluation only: see LICENSE.
 """
 Proof Vault: an append-only, hash-chained log of everything the assistant saw, proposed and did.
 

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Olivier Boukli (U-Ack-It)
+# SPDX-License-Identifier: LicenseRef-UAckIt-All-Rights-Reserved
+# All rights reserved. For reading and evaluation only: see LICENSE.
 """
 A 30-second walk through the safety core, with a fake phone and a fake crew. Run: python3 demo.py
 (In the real app, an AI reads the texts and proposes actions. Here the proposals are written by hand,
